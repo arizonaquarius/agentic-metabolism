@@ -1,6 +1,6 @@
 # Research direction
 
-*Agentic Metabolism · Working research thesis · November 25, 2026*
+*Agentic Metabolism · Working research thesis · November 30, 2026*
 
 Agentic Metabolism (AM) is an attempt to connect a person's evolving understanding of the world, their authority over software that helps them act in it, and the durable operational competence of tools they can use themselves.
 
@@ -87,6 +87,8 @@ An Agent Authority Contract is a proposed way to keep three records distinct: th
 AM is intended to outlast any one model, subscription, provider, storage system, or interface. A person ought to retain custody of their historical material and the commitments that govern future assistance.
 
 Portability will still have costs: not every platform provides the same APIs, permissions, context, or interface. The project does not assume all providers can or should be interchangeable at the implementation level. It asks how to keep *the user's intent and provenance* portable even when tools differ.
+
+AM could track how changes in statutes, court orders, regulatory decisions, provider agreements, privacy policies and supported access methods affect a person’s choices. Start with dated comparisons in the encounter record. If repeated reviews warrant tooling, deterministic checks could flag a changed source and a bounded agent could propose an interpretation for steward review. [Commercial Encounters](COMMERCIAL_RESISTANCE.md)
 
 An early research technique is to compare model reasoning **with and without carefully selected context**. More retrieved text may improve recall, but it can also supply a false premise with artificial confidence. Retrieval quality must be evaluated, not assumed.
 

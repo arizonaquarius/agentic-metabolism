@@ -26,7 +26,7 @@ A useful institution should retain not only its successes, but the difficulties,
 
 [Read the research direction →](DIRECTION.md)
 
-[Commercial Resistance →](COMMERCIAL_RESISTANCE.md) — a living record of encounters between independent personal computation and commercial infrastructure.
+[Commercial Encounters →](COMMERCIAL_RESISTANCE.md) — a living record of encounters between independent personal computation and commercial infrastructure.
 
 ## Architectural separation
 
@@ -88,7 +88,7 @@ Security properties are hypotheses until tested against specific invariants. Adv
 
 This public repository is a **separately authored description**, not a mirror of the private codebase. Detailed implementation, test evidence, machine configuration, credentials, and personal material remain private. The internal results described here cannot be reproduced from the public repository alone.
 
-**Start here:** [DIRECTION.md](DIRECTION.md) for the long-term ambition; [STATUS.md](STATUS.md) for what has and has not been demonstrated; [COMMERCIAL_RESISTANCE.md](COMMERCIAL_RESISTANCE.md) for documented encounters with commercial infrastructure.
+**Start here:** [DIRECTION.md](DIRECTION.md) for the long-term ambition; [STATUS.md](STATUS.md) for what has and has not been demonstrated; [Commercial Encounters](COMMERCIAL_RESISTANCE.md) for the case histories.
 
 **Publication workflow:** [AGENTS.md](AGENTS.md) describes proposal branches, privacy review and the small disclosure check.
 
