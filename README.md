@@ -26,6 +26,8 @@ A useful institution should retain not only its successes, but the difficulties,
 
 [Read the research direction →](DIRECTION.md)
 
+[Commercial Resistance →](COMMERCIAL_RESISTANCE.md) — a living record of encounters between independent personal computation and commercial infrastructure.
+
 ## Architectural separation
 
 Four logical components express different responsibilities. They are not four required running services or a completed package migration.
@@ -86,8 +88,8 @@ Security properties are hypotheses until tested against specific invariants. Adv
 
 This public repository is a **separately authored description**, not a mirror of the private codebase. Detailed implementation, test evidence, machine configuration, credentials, and personal material remain private. The internal results described here cannot be reproduced from the public repository alone.
 
-**Start here:** [DIRECTION.md](DIRECTION.md) for the long-term ambition; [STATUS.md](STATUS.md) for what has and has not been demonstrated.
+**Start here:** [DIRECTION.md](DIRECTION.md) for the long-term ambition; [STATUS.md](STATUS.md) for what has and has not been demonstrated; [COMMERCIAL_RESISTANCE.md](COMMERCIAL_RESISTANCE.md) for documented encounters with commercial infrastructure.
 
-**Documentation license:** The original text in this public README, [DIRECTION.md](DIRECTION.md), and [STATUS.md](STATUS.md) is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE-DOCS.md). Reuse and adaptation are welcome with appropriate attribution. The grant covers the specified public documentation, not implementation code, private research artifacts, or third-party material.
+**Documentation license:** The original text in this public README, [DIRECTION.md](DIRECTION.md), [STATUS.md](STATUS.md), and [COMMERCIAL_RESISTANCE.md](COMMERCIAL_RESISTANCE.md) is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE-DOCS.md). Reuse and adaptation are welcome with appropriate attribution. The grant covers the specified public documentation, not implementation code, private research artifacts, or third-party material.
 
 **Software license:** Not yet selected. A future public software release may be open-source under a separately chosen software license.
