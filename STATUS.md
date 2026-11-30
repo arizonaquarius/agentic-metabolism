@@ -1,6 +1,6 @@
 # Research status and claim boundaries
 
-*Public statement as of November 25, 2026. The implementation and detailed verification record are private. This document is not a security certification or a reproducible release package.*
+*Public statement as of November 29, 2026. The implementation and detailed verification record are private. This document is not a security certification or a reproducible release package.*
 
 ## Current checkpoint
 
@@ -30,12 +30,12 @@ The latest promoted checkpoint remains **v0.5.0**. The following separates subse
 | --- | --- |
 | **DEMONSTRATED** | Selected synthetic local files can be inventoried and hashed with deterministic content records and separate observation metadata. This is not a completed personal archive, transfer, backup or restoration system. |
 | **DEMONSTRATED** | Local analysis preserves supplied transaction-export bytes and source rows, produces capture-bounded reports, and compares two explicitly selected snapshots. Missing capture evidence and ambiguous identities remain unresolved; reports do not establish settlement or an authoritative personal ledger. |
-| **DEMONSTRATED** | A local read-only Glass demo supports browsing overview, obligation, observation and evidence views, with navigation regressions and targeted browser checks. Every example is fictional; no live account or archive is connected. |
-| **PARTIAL** | Information continuity, inventory, financial analysis and presentation each have working local components. A reviewed Glass service template and commit-pinned release/rollback procedure have local checks and rehearsal evidence; target-host activation, reboot/rollback and physical-device acceptance are not established in the reviewed record. End-to-end acquisition, independently verified archival promotion and production recovery remain unestablished. |
+| **DEMONSTRATED** | A read-only Glass demo supports browsing overview, obligation, observation and evidence views. On November 29 the owner activated a reviewed release on personally operated ARM64 hardware; host readback and physical mobile screenshots establish service activation and private HTTPS access. Every example is fictional; no live account or archive is connected. |
+| **PARTIAL** | Information continuity, inventory, financial analysis and presentation each have working local components. The Glass service template and commit-pinned release/rollback procedure have local checks, rehearsal and first target-host activation evidence. The owner reports full runbook completion; detailed post-reboot/independence readback and live rollback remain open. End-to-end acquisition, independently verified archival promotion and production recovery remain unestablished. |
 | **PARTIAL / PROPOSED** | Four logical roles for institutional continuity, presentation, archival custody and independently usable computation. Reviewed Agent Authority Contract record designs and synthetic checks exist, separating a Work Order, bounded grant and Result/Evidence Packet; APES describes accountable responsibilities. Operational grant enforcement, general selective corpus retrieval, automated workcarts and a general browser agent are not established. |
 | **UNRESOLVED** | Production identity and grant enforcement, credential custody, real-clock expiry and revocation, archive acceptance and recovery, hostile containment, and the retained regression discrepancy. |
 
-The Glass browser checks are limited emulation and interaction evidence, not physical-device, assistive-technology or complete accessibility certification. A November 22 merged deployment-preparation change does not establish that a service is installed, running or accepted. Local release rehearsal simulated privileged ownership and service restarts. The public repository contains no private implementation or underlying test artifacts.
+The earlier Glass browser checks were limited emulation and interaction evidence. Subsequent physical mobile screenshots and target-host readback establish the November 29 deployment within their observed scope, not complete accessibility certification or general recovery. Local rollback rehearsal simulated privileged ownership and service restarts; a real rollback has not yet been demonstrated. The public repository contains no private implementation or underlying test artifacts.
 
 ## Important unresolved boundaries
 
