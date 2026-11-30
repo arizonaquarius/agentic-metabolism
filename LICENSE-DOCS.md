@@ -5,6 +5,7 @@ The original public-facing documentation in the following files is made availabl
 - `README.md`
 - `DIRECTION.md`
 - `STATUS.md`
+- `COMMERCIAL_RESISTANCE.md`
 
 **License:** https://creativecommons.org/licenses/by/4.0/
 
