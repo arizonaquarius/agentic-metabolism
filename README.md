@@ -55,13 +55,15 @@ This is a conceptual map, **not** a complete implementation. Prefer deterministi
 
 ## Evidence-backed progress
 
-As of **November 29, 2026**, the documented promoted *private* implementation checkpoint remains **v0.5.0**, focused on information-plane evidence continuity.
+As of **November 30, 2026**, the documented promoted *private* implementation checkpoint remains **v0.5.0**, focused on information-plane evidence continuity.
 
 A fixed-input local prototype preserves source evidence, explicit interpretations, corrections, and reconstructable historical packets. Separate finite supervisor and qualification experiments exercise scoped authority, process observation, lifecycle behavior, accounting, and uncertainty.
 
 Subsequent merged development adds bounded local file inventories, source-preserving transaction-export analysis and snapshot comparison, and a read-only **Glass** browsing demo. Glass uses conspicuously fictional records; it is not connected to financial accounts or an archival service.
 
-On November 29, 2026, the owner commissioned the demo on personally operated ARM64 hardware using a reviewed, commit-pinned release, an unprivileged service identity, atomic release selection, and private HTTPS. Host readback and physical mobile screenshots demonstrate service activation and access. Full runbook completion is owner-reported; detailed post-reboot readback and a live rollback exercise remain open. The application runs without continuous model inference or external application hosting. This is a bounded operational milestone after the checkpoint, not a new promoted release or a deployed cognitive assistant.
+On November 29, 2026, the owner commissioned the demo on personally operated ARM64 hardware using a reviewed, commit-pinned release, an unprivileged service identity, atomic release selection, and private HTTPS. Host readback and physical mobile screenshots demonstrate service activation and access. Full runbook completion is owner-reported. A subsequent dated host observation demonstrates startup after reboot and successful application requests; all eight reported runtime file digests match the reviewed source revision. Explicit client-independence conditions and a live rollback exercise remain open. The application runs without continuous model inference or external application hosting. This is a bounded operational milestone after the checkpoint, not a new promoted release or a deployed cognitive assistant.
+
+The physical storage and access boundaries for a small personal archive have also been characterized. First archival acceptance and independent restoration remain to be demonstrated.
 
 Broader archival services, general corpus ingestion and selective context assembly, institutional case-history retrieval, shared workers, live integrations and operational Agent Authority Contract enforcement remain proposed or partial. The research direction is informed by actual personal workflows, but their individual successes do not establish an integrated AM system. [STATUS.md](STATUS.md) distinguishes **DEMONSTRATED**, **PARTIAL**, **PROPOSED** and **UNRESOLVED** work.
 
