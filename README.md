@@ -12,7 +12,7 @@ Three complementary concerns shape the project:
 
 A newer AI summary should not quietly replace original evidence. A persistent reminder should not become standing permission to act. A model reporting success is not the same thing as observing an effect.
 
-AM is an **early-stage research and development project**. Small working components coexist with unfinished integration and architectural experiments. It is not a publicly available personal assistant, a production security platform, or an unrestricted autonomous system.
+AM is a **non-commercial personal research and development project**. Small working components coexist with unfinished integration and architectural experiments. It is not a publicly available personal assistant, a production security platform, or an unrestricted autonomous system.
 
 ## Why build it?
 
@@ -55,19 +55,29 @@ This is a conceptual map, **not** a complete implementation. Prefer deterministi
 
 ## Evidence-backed progress
 
-As of **November 30, 2026**, the documented promoted *private* implementation checkpoint remains **v0.5.0**, focused on information-plane evidence continuity.
+As of **December 6, 2026**, AM's latest promoted private checkpoint is **v0.5.0**,
+which lets a reader reconstruct what a fixed set of sources supported before a
+later correction. Since then, the Steward has begun using AM as personally
+operated infrastructure.
 
-A fixed-input local prototype preserves source evidence, explicit interpretations, corrections, and reconstructable historical packets. Separate finite supervisor and qualification experiments exercise scoped authority, process observation, lifecycle behavior, accounting, and uncertainty.
+Glass gives the Steward a private place to read selected institutional documents.
+A document keeps its link and identifies its source revision. A publisher can
+deliver a new edition without reinstalling the application. The Bank of Me
+reader has been tested with fictional financial records. Everyday navigation
+opens on a choice of publications, with fictional examples in a separate area.
 
-Subsequent merged development adds bounded local file inventories, source-preserving transaction-export analysis and snapshot comparison, and a read-only **Glass** browsing demo. Glass uses conspicuously fictional records; it is not connected to financial accounts or an archival service.
+The first private deployment was observed serving a phone and later serving
+requests after reboot. On December 6 the Steward reported a successful live
+rollback and installing Glass on a phone and a desktop. Separately, a controlled
+desktop trial recorded installation and launch in a standalone window. Offline
+client use and publication of actual financial records remain unverified.
 
-On November 29, 2026, the owner commissioned the demo on personally operated ARM64 hardware using a reviewed, commit-pinned release, an unprivileged service identity, atomic release selection, and private HTTPS. Host readback and physical mobile screenshots demonstrate service activation and access. Full runbook completion is owner-reported. A subsequent dated host observation demonstrates startup after reboot and successful application requests; all eight reported runtime file digests match the reviewed source revision. Explicit client-independence conditions and a live rollback exercise remain open. The application runs without continuous model inference or external application hosting. This is a bounded operational milestone after the checkpoint, not a new promoted release or a deployed cognitive assistant.
-
-The physical storage and access boundaries for a small personal archive have also been characterized. First archival acceptance and independent restoration remain to be demonstrated.
-
-Broader archival services, general corpus ingestion and selective context assembly, institutional case-history retrieval, shared workers, live integrations and operational Agent Authority Contract enforcement remain proposed or partial. The research direction is informed by actual personal workflows, but their individual successes do not establish an integrated AM system. [STATUS.md](STATUS.md) distinguishes **DEMONSTRATED**, **PARTIAL**, **PROPOSED** and **UNRESOLVED** work.
-
-This does **not** establish a general long-term memory service, autonomous interpretation of arbitrary documents, or production-ready containment. Generic hostile-workload admission remains closed. A planned hostile qualification campaign has not been executed, and a historical regression discrepancy remains unresolved despite successful later reruns.
+The project also records acceptance of a first evidence collection and recovery
+of a small, separately selected set of system records from an independent copy.
+A person can inventory files, compare supplied transaction exports and prepare
+editions without calling a model. General archive recovery, live acquisition
+and broader delegated action remain research questions. Hostile workload
+admission remains closed, and an earlier regression discrepancy is unresolved.
 
 [Read the research status and limits →](STATUS.md)
 

@@ -1,6 +1,6 @@
 # Research status and claim boundaries
 
-*Public statement as of November 30, 2026. The implementation and detailed verification record are private. This document is not a security certification or a reproducible release package.*
+*Public statement as of December 6, 2026. The implementation and detailed verification record are private. This document is not a security certification or a reproducible release package.*
 
 ## Current checkpoint
 
@@ -30,12 +30,18 @@ The latest promoted checkpoint remains **v0.5.0**. The following separates subse
 | --- | --- |
 | **DEMONSTRATED** | Selected synthetic local files can be inventoried and hashed with deterministic content records and separate observation metadata. This is not a completed personal archive, transfer, backup or restoration system. |
 | **DEMONSTRATED** | Local analysis preserves supplied transaction-export bytes and source rows, produces capture-bounded reports, and compares two explicitly selected snapshots. Missing capture evidence and ambiguous identities remain unresolved; reports do not establish settlement or an authoritative personal ledger. |
-| **DEMONSTRATED** | A read-only Glass demo supports browsing overview, obligation, observation and evidence views. On November 29 the owner activated a reviewed release on personally operated ARM64 hardware; host readback and physical mobile screenshots establish service activation and private HTTPS access. Every example is fictional; no live account or archive is connected. |
-| **PARTIAL** | Information continuity, inventory, financial analysis and presentation each have working local components. The Glass service template and commit-pinned release/rollback procedure have local checks, rehearsal and first target-host activation evidence. The owner reports full runbook completion; subsequent host readback establishes boot recovery and consistency of eight reported runtime file digests with the reviewed source revision. Explicit client-independence evidence and live rollback remain open. Dedicated archival storage and existing access boundaries have been inspected; first archival acceptance, independent restoration and end-to-end acquisition remain unestablished. |
+| **DEMONSTRATED** | A publisher prepares selected institutional documents. Glass lets a reader browse them by stable link and inspect each source revision. The reader can serve an accepted edition while its original sources are unavailable. The financial publication workflow validates selected inputs and retains the last accepted edition after a rejected update. Its tests used fictional records. |
+| **OBSERVED IN OPERATION** | A private release served a physical phone on November 29. November 30 host observations recorded successful requests after reboot and eight runtime file digests matching the reviewed release. Which client made those later requests remains unknown. |
+| **TESTED / STEWARD-REPORTED** | The installable web application opens on the same publication chooser in a tab or a standalone window. A controlled desktop installation and launch were recorded. On December 6 the Steward separately reported installation on the operational phone and desktop, and successful live rollback. The exact operational release transitions and each device’s launch conditions await independent confirmation. |
+| **RECORDED CUSTODY** | A December handoff records acceptance of one evidence collection. It separately records restoration of a selected set of system records on another machine. Recovery of ordinary deposits, financial working records and the wider archive remains open. |
 | **PARTIAL / PROPOSED** | Four logical roles for institutional continuity, presentation, archival custody and independently usable computation. Reviewed Agent Authority Contract record designs and synthetic checks exist, separating a Work Order, bounded grant and Result/Evidence Packet; APES describes accountable responsibilities. Operational grant enforcement, general selective corpus retrieval, automated workcarts and a general browser agent are not established. |
-| **UNRESOLVED** | Production identity and grant enforcement, credential custody, real-clock expiry and revocation, archive acceptance and recovery, hostile containment, and the retained regression discrepancy. |
+| **UNRESOLVED** | Production identity and grant enforcement, credential custody, real-clock expiry and revocation, recovery coverage beyond the selected records, hostile containment, and the retained regression discrepancy. |
 
-The earlier Glass browser checks were limited emulation and interaction evidence. Subsequent physical mobile screenshots and target-host readback establish the November 29 deployment within their observed scope. November 30 host readback adds post-reboot operation and a comparison of reported runtime file digests against the reviewed source, not complete host integrity, accessibility certification or general recovery. Local rollback rehearsal simulated privileged ownership and service restarts; a real rollback has not yet been demonstrated. The public repository contains no private implementation or underlying test artifacts.
+Bank of Me is the first financial application under study. The current reader
+can display a reviewed edition, including gaps in what the sources support.
+Publishing real records would require source selection, an approved audience,
+tested access restrictions and recovery evidence for that selection. An online
+installation supplies neither financial access nor evidence of offline use.
 
 ## Important unresolved boundaries
 
@@ -57,7 +63,7 @@ The project is exploring or considering:
 
 - A source-preserving personal conversation and document corpus, with longitudinal retrieval, task-scoped context assembly, branch-aware reconstruction and contradiction handling. An earlier research corpus and derived case records motivate this direction; the general ongoing intake/retrieval service is not established.
 - Source-linked institutional case histories that preserve failed attempts, observed outcomes, the person's reported experience and remaining work without replacing originals.
-- Independently useful deterministic tools and scoped agent investigations at unresolved inflection points; durable identity, routine service observation, graceful degradation and independent recovery. Specific mechanisms and operational acceptance are open.
+- Extending the existing deterministic tools to additional acquisition sources, and evaluating bounded investigations when the tools leave a question unresolved. Routine service observation, durable identity and broader recovery each need their own operational evidence.
 - Evaluation of context selection and historical reconstruction, including explicit tests of **with-context versus without-context** reasoning.
 - A human-facing cognitive interface to examine associations, decisions, dissent, corrections, and unresolved questions.
 - Long-lived objectives that can surface a useful next step without automatically extending the authority previously granted.

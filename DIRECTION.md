@@ -1,6 +1,6 @@
 # Research direction
 
-*Agentic Metabolism · Working research thesis · November 30, 2026*
+*Agentic Metabolism · Working research thesis · December 6, 2026*
 
 Agentic Metabolism (AM) is an attempt to connect a person's evolving understanding of the world, their authority over software that helps them act in it, and the durable operational competence of tools they can use themselves.
 
@@ -78,7 +78,14 @@ Favor deterministic tools for routine work. Named, repeatable checks and bounded
 
 Institutional resilience is a complementary concern: preserve independent recovery paths, observe service health and degrade gracefully rather than making routine maintenance depend on inference. Distinguish methods from mechanisms. Durable references should survive verified renames, relocations and revisions, without treating successful resolution as permission to read or execute. A registry, scheduler or observer may implement part of a method; no particular service or software stack follows merely from naming the responsibility.
 
-The local Glass demonstration is a limited browsing experiment using fictional data. Inventory and transaction-export analysis provide other small implemented slices; live connections and a complete cognitive interface remain future work. Their limits are recorded in [STATUS.md](STATUS.md).
+Ordinary use now supplies concrete research questions. Can the Steward open a
+document on another device, tell which revision it reflects, and keep reading an
+accepted edition when the original source is unavailable? If a publication
+update fails, can the reader see what is still known and how old it is?
+Institutional browsing and the first selective restore give these questions a
+practical starting point. Bank of Me is a bounded financial reading project.
+The next decision is which source records merit preservation and who may read
+their published selection. [Research status](STATUS.md)
 
 An Agent Authority Contract is a proposed way to keep three records distinct: the **Work Order** describing the objective and origin, the **grant** bounding what may be done, and the **Result/Evidence Packet** recording observations, uncertainty and handoff. A useful request does not create a grant, and a completed packet does not independently verify an effect or authorize archival acceptance. Assess, Propose, Execute and Steward (APES) describe accountable responsibilities rather than four autonomous agents. The person retains final stewardship. Reviewed document contracts and synthetic checks are not an operational AAC enforcement system.
 
