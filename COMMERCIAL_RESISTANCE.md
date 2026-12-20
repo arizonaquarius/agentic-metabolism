@@ -17,6 +17,9 @@ Originally titled *Commercial Resistance*, this record uses *Encounters* because
 | AM-CR-001 | November 2026 | Personal financial-record acquisition | Access restriction observed; alternate workflow reportedly succeeded |
 | AM-CR-002 | November 2026 | Google Workspace AI Tools Addendum | Published policy; applicability unresolved |
 | AM-CR-003 | November 2026 | Independent cross-account phishing analysis | Successful investigation; future retention question unresolved |
+| AM-CR-008 | December 6, 2026 account | Choosing a maintenance tool | Subscription allowed to lapse, replacement preferred |
+| AM-CR-009 | December 8, 2026 account | Reading selected app records | Broader privileges investigated, purchase criteria changed |
+| AM-CR-011 | December 17, 2026 account | Correcting a sent message | Editing control could not be found, cause and duration unresolved |
 
 ### AM-CR-001 — Acquiring personal financial records
 
@@ -53,6 +56,38 @@ Originally titled *Commercial Resistance*, this record uses *Encounters* because
 **Status.** The investigation succeeded. A persistent threat observatory has not been implemented. Whether particular API-derived findings can be retained under the applicable policies remains unresolved; this is not evidence that Google blocked the investigation or that the proposed register is necessarily prohibited.
 
 **Evidence and limits.** Public summary of a private, contemporaneous investigation, not an independently reproducible security audit. Account identifiers, tracking values, raw MIME, live suspicious URLs and private correspondence are intentionally omitted. The precise attack mechanisms and operator identities were not established. The sample does not establish account compromise or individualized targeting.
+
+### AM-CR-008 — Choosing a maintenance tool
+
+**Objective.** Inspect what a maintenance tool would do and direct the work personally.
+
+**Encounter and outcome.** On December 6, 2026, the Steward reported letting a CCleaner subscription lapse after the change in direction with version 7. The Steward preferred FluentCleaner for inspecting and directing maintenance. December 6 dates the account. The lapse date is unknown.
+
+**Evidence and limits.** The [Winapp2 maintainers](https://github.com/MoscaDotTo/Winapp2/blob/f967330a5cf0e701954fb51726e85722d0d36487/README.md#ccleaner-7) describe a change in how CCleaner 7 loads standalone rules and a later community adaptation. [FluentCleaner's documentation](https://github.com/builtbybel/FluentCleaner/blob/f73c89a05df3d604d517bc93649e15cd3a37d639/README.md) describes support for Winapp2 rules. The Steward's preference does not establish which rules work in each version or whether the tools produce equivalent results.
+
+**Design question.** Can AM preserve a maintenance procedure in a form the person can inspect, change and check against the same expected results when replacing the tool?
+
+### AM-CR-009 — Reading selected app records
+
+**Objective.** Read selected app records on a Samsung phone without changing them.
+
+**Encounter and outcome.** On December 8, 2026, the Steward reported difficulty inspecting the records. The experience led the Steward to investigate broader privileges and change the criteria for a future phone purchase. The Steward reported neither a device modification nor a purchase.
+
+**Evidence and limits.** [Android's application sandbox documentation](https://source.android.com/docs/security/app-sandbox) explains how isolation protects apps and their data from unauthorized access by other apps. The cause of the difficulty in this instance remains unverified.
+
+**Design question.** Could a narrowly scoped, read-only export or permission give the person the records needed for AM while reducing pressure to seek wider access?
+
+<a name="am-cr-011"></a>
+
+### AM-CR-011 — Correcting a sent message
+
+**Objective.** Correct a message already sent in a ChatGPT conversation.
+
+**Encounter and outcome.** On December 17, 2026, the Steward reported being unable to find the editing control for a sent message. That interrupted a familiar way of correcting a conversation.
+
+**Evidence and limits.** [OpenAI Support replies on December 16 and 17](https://community.openai.com/t/bug-edit-button-no-longer-appears-for-sent-messages-in-new-chats-on-chatgpt-web/1431501?page=2) acknowledge reports and describe differing experiences. The cause and duration of the Steward's difficulty remain open. [OpenAI's export documentation](https://help.openai.com/en/articles/7260999-exporting-your-chatgpt-history-and-data) distinguishes the viewer from the underlying data files. Neither the missing control nor a change in the viewer demonstrates loss of conversation history.
+
+**Design question.** Can AM trace a correction and the branches that followed it across exports, even when the interface changes? The proposed [conversation export coverage test](DIRECTION.md#conversation-export-coverage) starts with the underlying records.
 
 ## Method and publication boundary
 

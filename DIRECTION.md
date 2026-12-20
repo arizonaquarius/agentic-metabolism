@@ -1,6 +1,6 @@
 # Research direction
 
-*Agentic Metabolism · Working research thesis · December 6, 2026*
+*Agentic Metabolism · Working research thesis · December 20, 2026*
 
 Agentic Metabolism (AM) is an attempt to connect a person's evolving understanding of the world, their authority over software that helps them act in it, and the durable operational competence of tools they can use themselves.
 
@@ -32,7 +32,11 @@ A useful case history preserves the original difficulty, constraints, attempts (
 
 Keep original conversation identities, timestamps, ancestry, branches, corrections and source references where available. Deterministic retrieval primitives should be independently usable. Core can assemble a temporary, task-scoped context package containing just the relevant and authorized material, leaving unrelated private history in custody. A context packet is not a grant to act. Selection quality, reconstruction accuracy, access controls and recovery require tests of their own.
 
-An early candidate experiment is to retrieve a known practical episode from an imprecise recollection, reconstruct related branches without counting copied history twice, and separate reported satisfaction from independently established effects. These are intended tests, not a claim of an existing general retrieval system.
+### Conversation export coverage
+
+Before evaluating retrieval, compare overlapping exports of the same conversation history. For the shared period, match message identities, trace parent links, reconstruct branches and account for attachments. Record missing material, conflicting versions and links that cannot be resolved. Check the underlying files separately from what a viewer displays. An apparent gap may remain unexplained. [The Steward's experience editing a sent message](COMMERCIAL_RESISTANCE.md#am-cr-011) illustrates why interface behavior alone cannot settle a question about preserved history.
+
+Then try to recover a known episode from an imprecise recollection. Compare the result with the documented branches, check whether shared history was counted twice and distinguish reported satisfaction from independently observed effects. Record which omissions were already present in the inputs and which arose during retrieval. These are proposed tests of a future retrieval system.
 
 ## Why “metabolism”?
 
@@ -74,18 +78,20 @@ An information packet is not an authority token. A model's assertion of success 
 
 The working direction separates institutional continuity, reasoning and governance (**am-core**), human inspection (**am-glass**), original custody and controlled archive acceptance (**am-phygitals**), and bounded shared computation (**am-utilities**). These are logical responsibilities, not four deployed services. Core and Utilities matter equally: a person or agent needs both the context to choose well and dependable tools to act on that choice. Routine access to preserved material and independently executable utilities should not require a reasoning model, Core or Glass.
 
-Favor deterministic tools for routine work. Named, repeatable checks and bounded, preauthorized responses can handle known conditions; invoke agentic investigation at an inflection point where evidence conflicts, known responses fail, or judgment among alternatives is useful. Assemble a temporary workcart with the objective, relevant evidence, available tools, authority and acceptance conditions. An investigation can be valuable even if it only narrows a problem. Consequential outcomes require independent verification. Retain useful operational evidence; review and test proposed improvements to the deterministic tools before adopting them.
+Favor deterministic tools for routine work. A check should say what it examined, what it found and where its evidence ends. When the next step depends on a person's priorities or a change in authority, ask the person. When observations conflict or a known response fails, consider a bounded investigation. Give it a specific question, relevant evidence, permitted tools, limits and a stopping condition. Narrowing the uncertainty may be a useful result in itself. Review and test any proposed change to the routine procedure before adopting it.
 
 Institutional resilience is a complementary concern: preserve independent recovery paths, observe service health and degrade gracefully rather than making routine maintenance depend on inference. Distinguish methods from mechanisms. Durable references should survive verified renames, relocations and revisions, without treating successful resolution as permission to read or execute. A registry, scheduler or observer may implement part of a method; no particular service or software stack follows merely from naming the responsibility.
 
-Ordinary use now supplies concrete research questions. Can the Steward open a
-document on another device, tell which revision it reflects, and keep reading an
-accepted edition when the original source is unavailable? If a publication
-update fails, can the reader see what is still known and how old it is?
-Institutional browsing and the first selective restore give these questions a
-practical starting point. Bank of Me is a bounded financial reading project.
-The next decision is which source records merit preservation and who may read
-their published selection. [Research status](STATUS.md)
+### Tests from ordinary use
+
+The [post-checkpoint observations and cases](STATUS.md#merged-development-after-the-checkpoint) suggest four experiments.
+
+- **Identify the edition.** After a rejected update or a rollback, ask a reader to identify the Bank of Me edition on screen, how old it is, which sources it reflects and which expected inputs are missing. Compare the answers with the publication record. Test loss of access to the original sources separately from disconnecting the reading device.
+- **Follow an item out of scope.** Replay a fictional review with matching balances. Move an unresolved item across a category boundary, then repeat with a date cutoff. Can the reviewer trace its identity across both snapshots and see why it left the selection? Require an explicit disposition or keep the question open.
+- **Demonstrate recovery.** Define a useful task before an interruption. Afterward, have a client request fresh work and independently check the result against the agreed criteria. Record gaps in observation. Test automatic resumption and operation in isolation separately. For an archive, restore the selected material and check that it can be used for its intended purpose.
+- **Decide when to investigate.** Present a routine check with a missing sample, then with continuing diagnostics and a failed functional check. Can it distinguish insufficient evidence from a recorded failure? Ask what a bounded investigation could resolve and which choices require the Steward. Evidence of failure grants no permission to intervene. Authorization to intervene supplies no evidence of recovery.
+
+### Authority and accountable roles
 
 An Agent Authority Contract is a proposed way to keep three records distinct: the **Work Order** describing the objective and origin, the **grant** bounding what may be done, and the **Result/Evidence Packet** recording observations, uncertainty and handoff. A useful request does not create a grant, and a completed packet does not independently verify an effect or authorize archival acceptance. Assess, Propose, Execute and Steward (APES) describe accountable responsibilities rather than four autonomous agents. The person retains final stewardship. Reviewed document contracts and synthetic checks are not an operational AAC enforcement system.
 

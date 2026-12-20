@@ -1,6 +1,6 @@
 # Research status and claim boundaries
 
-*Public statement as of December 6, 2026. The implementation and detailed verification record are private. This document is not a security certification or a reproducible release package.*
+*Public statement as of December 20, 2026. The implementation and detailed verification record are private. Readers cannot reproduce the internal results from these documents alone. This is not a security certification.*
 
 ## Current checkpoint
 
@@ -24,24 +24,34 @@ The information-plane prototype also includes a bounded experiment using reviewe
 
 ## Merged development after the checkpoint
 
-The latest promoted checkpoint remains **v0.5.0**. The following separates subsequent merged capabilities from partial components, proposals and unresolved questions; no new release is implied:
+The table covers subsequent merged work and separately identifies project observations, the Steward's reports and unresolved questions. The latest promoted checkpoint remains **v0.5.0**.
 
 | Status | Work and evidence boundary |
 | --- | --- |
 | **DEMONSTRATED** | Selected synthetic local files can be inventoried and hashed with deterministic content records and separate observation metadata. This is not a completed personal archive, transfer, backup or restoration system. |
-| **DEMONSTRATED** | Local analysis preserves supplied transaction-export bytes and source rows, produces capture-bounded reports, and compares two explicitly selected snapshots. Missing capture evidence and ambiguous identities remain unresolved; reports do not establish settlement or an authoritative personal ledger. |
-| **DEMONSTRATED** | A publisher prepares selected institutional documents. Glass lets a reader browse them by stable link and inspect each source revision. The reader can serve an accepted edition while its original sources are unavailable. The financial publication workflow validates selected inputs and retains the last accepted edition after a rejected update. Its tests used fictional records. |
+| **DEMONSTRATED** | Local analysis preserves supplied transaction-export bytes and source rows and produces reports limited to the captured material. December 8–16 work included review and replay of selected snapshots. A separate two-day exercise rehearsed acquisition, preservation and reading with fictional records. Missing capture evidence and ambiguous identities remain unresolved. These exercises establish no account access, automated ledger posting or settlement. |
+| **DEMONSTRATED** | A publisher prepares selected institutional documents. Glass lets a reader browse them by stable link and inspect each source revision. An accepted edition can still be served when its original sources are unavailable. Earlier financial publication tests used fictional records to check input validation and retention of the last accepted edition after a rejected update. |
 | **OBSERVED IN OPERATION** | A private release served a physical phone on November 29. November 30 host observations recorded successful requests after reboot and eight runtime file digests matching the reviewed release. Which client made those later requests remains unknown. |
-| **TESTED / STEWARD-REPORTED** | The installable web application opens on the same publication chooser in a tab or a standalone window. A controlled desktop installation and launch were recorded. On December 6 the Steward separately reported installation on the operational phone and desktop, and successful live rollback. The exact operational release transitions and each device’s launch conditions await independent confirmation. |
-| **RECORDED CUSTODY** | A December handoff records acceptance of one evidence collection. It separately records restoration of a selected set of system records on another machine. Recovery of ordinary deposits, financial working records and the wider archive remains open. |
+| **INSTALLATION AND READING** | On December 6 the Steward reported installing Glass on a phone and a desktop. The project recorded installation on the physical phone and separately observed a standalone view there. A controlled desktop test recorded installation and launch in a standalone window. Immediate launch from the phone icon and disconnected private reading remain unconfirmed. |
+| **LIVE ROLLBACK** | Later review of December 6 records supports activation, live rollback to the previous release and reactivation. An authorized client read the same accepted private Bank of Me edition across the transitions. A different client was denied that read, and a write was refused. |
+| **SELECTIVE RECOVERY** | The project recorded acceptance of one evidence collection. Separate exercises on December 5–7 restored selected evidence, system records and approved publication inputs. Recovery of the wider archive remains open. |
+| **HUMAN REVIEW OF ANNOTATIONS** | On December 6 the Steward reviewed a fixed response against three fictional documents, revised and kept one source-linked relationship and declined three standalone annotations. The local exercise made no model call and did not test reasoning quality. |
+| **SEPARATELY CHECKED CONTRIBUTIONS** | On December 15–18 two development environments delivered their first separately checked contributions through human coordination. One distinguishes resource access, release identity and service health. The other compares a directory copy against an independently specified inventory. Equality alone establishes neither custody nor recovery. A saved-report reader underwent desktop checks. A separate navigation prototype used fictional data outside the served application. |
+| **OBSERVED IN OPERATION** | On December 19–20 the project observed local diagnostics, peer reports and delivery of alerts under the conditions tested. Delivery is not guaranteed. A recovery evaluator offered advice only, and interventions remained disabled. Both environments ran local development checks without inference, separately from the phone-requested work below. Neither automatic task dispatch nor autonomous recovery was demonstrated. |
 | **PARTIAL / PROPOSED** | Four logical roles for institutional continuity, presentation, archival custody and independently usable computation. Reviewed Agent Authority Contract record designs and synthetic checks exist, separating a Work Order, bounded grant and Result/Evidence Packet; APES describes accountable responsibilities. Operational grant enforcement, general selective corpus retrieval, automated workcarts and a general browser agent are not established. |
 | **UNRESOLVED** | Production identity and grant enforcement, credential custody, real-clock expiry and revocation, recovery coverage beyond the selected records, hostile containment, and the retained regression discrepancy. |
 
-Bank of Me is the first financial application under study. The current reader
-can display a reviewed edition, including gaps in what the sources support.
-Publishing real records would require source selection, an approved audience,
-tested access restrictions and recovery evidence for that selection. An online
-installation supplies neither financial access nor evidence of offline use.
+### Service health, December 19–20
+
+During an incident, the project continued to receive diagnostic reports while functional service checks failed. A separate one-day observation trial covered the two directions unevenly. A missing sample establishes neither success nor failure.
+
+After controlled reboots the next day, the Steward requested a fresh task on each machine by phone and confirmed both replies. That tested whether the Steward could get useful work done again. The initiating cause, automatic resumption and operation in isolation remain unresolved.
+
+### Completeness, fictional replay on December 16
+
+The balances matched and the review showed no exception. An unresolved item kept its identity but had changed category or moved beyond the cutoff. The comparison detected a change. The review lost sight of the item when it left scope.
+
+Both snapshots survived and no posting occurred. The defect remains open. A complete review must account for items that leave its scope as well as those still in it.
 
 ## Important unresolved boundaries
 
@@ -63,7 +73,7 @@ The project is exploring or considering:
 
 - A source-preserving personal conversation and document corpus, with longitudinal retrieval, task-scoped context assembly, branch-aware reconstruction and contradiction handling. An earlier research corpus and derived case records motivate this direction; the general ongoing intake/retrieval service is not established.
 - Source-linked institutional case histories that preserve failed attempts, observed outcomes, the person's reported experience and remaining work without replacing originals.
-- Extending the existing deterministic tools to additional acquisition sources, and evaluating bounded investigations when the tools leave a question unresolved. Routine service observation, durable identity and broader recovery each need their own operational evidence.
+- Extending deterministic tools to additional acquisition sources and testing when conflicting observations warrant a bounded investigation. Gaps in service observation, durable identity and recovery beyond the selected material need further work.
 - Evaluation of context selection and historical reconstruction, including explicit tests of **with-context versus without-context** reasoning.
 - A human-facing cognitive interface to examine associations, decisions, dissent, corrections, and unresolved questions.
 - Long-lived objectives that can surface a useful next step without automatically extending the authority previously granted.
