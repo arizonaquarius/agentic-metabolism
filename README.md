@@ -2,9 +2,11 @@
 
 **Research into durable personal context, independent operational tools, and bounded agency.**
 
-Agentic Metabolism (AM) is an experimental personal institution: a system for preserving the history of a person's thinking and work across conversations, documents, models, and years, and making that experience useful in subsequent decisions and operations.
+When a subscription comes up for renewal, can you recover the reasons you decided to keep it last year? The answer may be scattered across conversations and documents. A summary of the decision may leave out the problem you were trying to solve or the alternative you meant to try.
 
-Three complementary concerns shape the project:
+Agentic Metabolism (AM) is an experimental personal institution that grew in part from a study of personal conversation histories. Its aim is to preserve the reasoning behind decisions, turn recurring work into tools a person can use without a model, and give that person an independent way to check the results.
+
+Three complementary concerns shape the research.
 
 - **Information continuity.** Where did a claim originate? Was it observed, inferred, disputed, or corrected? Can we reconstruct what was understood *at the time*, before later evidence arrived?
 - **Operational competence.** What can dependable, independently usable tools collect, transform, verify, maintain or recover without needing a reasoning model?
@@ -16,30 +18,22 @@ AM is a **non-commercial personal research and development project**. Small work
 
 ## Why build it?
 
-Digital systems preserve outcomes more readily than the paths that produced them. Conversations accumulate, objectives get lost, and interpretations are compressed into summaries. A mistaken synthesized memory may be repeated until it looks like established fact.
+The longer-term ambition is a **personal cognitive interface** where a person can revisit observations, inspect changes of mind, recover unfinished objectives, test competing interpretations and enlist replaceable models and tools. The original evidence remains available for challenge and correction. The person remains responsible for intent and consequential authorization.
 
-The longer-term ambition is a **personal cognitive interface**: an environment in which a person can revisit observations, inspect changes of mind, recover unfinished objectives, test competing interpretations, and enlist replaceable models and tools. The original evidence remains available for challenge and correction. The person remains responsible for intent and consequential authorization.
+Consider a recurring check on a collection of files. Keep the reason for selecting them and an inventory of what belongs in the collection. Use a tool to compare a copy against that inventory. Then try restoring the material and using it. A matching copy answers only the first question about recovery.
 
-“Metabolism” is a working metaphor for the circulation and transformation of information and work: experience is preserved, relevant context is recovered, tools and people perform operations, outcomes are observed, and the record grows. It is not a claim to have solved memory or cognition.
-
-A useful institution should retain not only its successes, but the difficulties, failed attempts, corrections, unresolved work and the person's own account of why an outcome mattered. Such case histories are revisable interpretations linked to evidence, not replacements for the sources. Practical outcomes, reduced repetitive effort and demonstrated recovery matter more than agent activity or the volume of generated reports.
-
-[Read the research direction →](DIRECTION.md)
-
-[Commercial Encounters →](COMMERCIAL_RESISTANCE.md) — a living record of encounters between independent personal computation and commercial infrastructure.
+“Metabolism” is a metaphor for how experience feeds back into practice. A failed restore might change the procedure, prompt a better check or reopen the original decision. The record should preserve the failure and the person's reasons for changing course.
 
 ## Architectural separation
 
-Four logical components express different responsibilities. They are not four required running services or a completed package migration.
+Four logical responsibilities support this practice.
 
 | Component | Intended responsibility |
 | --- | --- |
-| **am-core** | Institutional continuity and learning: task-scoped context assembly from preserved experience, interpretation, persistent intent and governance. |
-| **am-utilities** | Independently useful deterministic tools for retrieval, collection, transformation, verification and routine work. |
-| **am-phygitals** | Preservation, provenance, controlled archival acceptance, custody and recovery. |
-| **am-glass** | Human-facing inspection of evidence, decisions, proposals and operational state. |
-
-Core and Utilities are complementary, not a hierarchy of importance. The ability to understand the circumstances of a task is distinct from the ability to perform it reliably. A utility should remain usable by the person or an authorized agent without requiring Core or a model to run. In turn, operational evidence can inform Core's later investigations and help improve the tools.
+| **Core** (`am-core`) | Bring the original objective, relevant evidence, earlier decisions and corrections back into view for the task at hand. |
+| **Utilities** (`am-utilities`) | Give a person or an authorized agent repeatable tools for work such as inventory and comparison, usable without Core or a reasoning model. |
+| **Phygitals** (`am-phygitals`) | Preserve originals and their provenance, record what was accepted into custody and test what can be recovered. |
+| **Glass** (`am-glass`) | Let a person inspect the evidence, see what changed and decide what still needs attention. |
 
 The architecture also distinguishes information, proposals, authority, execution, and observation. These are boundaries across components, rather than additional mandatory services.
 
@@ -51,48 +45,29 @@ The architecture also distinguishes information, proposals, authority, execution
 | **Execution** | Work is constrained by reviewed interfaces and runtime boundaries, not assumed model obedience. |
 | **Independent observation** | Record outcomes, resource use, failures, and uncertainty without treating an agent's self-report as proof. |
 
-This is a conceptual map, **not** a complete implementation. Prefer deterministic operations and known failure handling; introduce bounded model judgment when evidence conflicts, a problem is novel, or a choice among tools warrants interpretation. Keep durable methods and identities separate from replaceable mechanisms. A named institutional responsibility does not require a dedicated daemon, database or agent.
+This conceptual map leaves room to combine responsibilities in different ways. Only parts of it have been implemented.
 
 ## Evidence-backed progress
 
-As of **December 6, 2026**, AM's latest promoted private checkpoint is **v0.5.0**,
-which lets a reader reconstruct what a fixed set of sources supported before a
-later correction. Since then, the Steward has begun using AM as personally
-operated infrastructure.
+As of **December 20, 2026**, the latest promoted private checkpoint remains **v0.5.0**. It lets a reader reconstruct what a fixed set of sources supported before a later correction.
 
-Glass gives the Steward a private place to read selected institutional documents.
-A document keeps its link and identifies its source revision. A publisher can
-deliver a new edition without reinstalling the application. The Bank of Me
-reader has been tested with fictional financial records. Everyday navigation
-opens on a choice of publications, with fictional examples in a separate area.
+Since then, the project has recorded separate restores of selected material and tested whether a reader could keep using Glass through a change of release. A later review of December 6 records showed that an authorized client could read the same accepted private edition of Bank of Me, AM's financial reading project, when a release was activated, rolled back to the previous release and activated again.
 
-The first private deployment was observed serving a phone and later serving
-requests after reboot. On December 6 the Steward reported a successful live
-rollback and installing Glass on a phone and a desktop. Separately, a controlled
-desktop trial recorded installation and launch in a standalone window. Offline
-client use and publication of actual financial records remain unverified.
+The project also studied how a person reviews proposed annotations. Given a fixed response and three fictional documents, the Steward revised and kept one source-linked relationship and declined three standalone annotations. The exercise used no model and did not test reasoning quality.
 
-The project also records acceptance of a first evidence collection and recovery
-of a small, separately selected set of system records from an independent copy.
-A person can inventory files, compare supplied transaction exports and prepare
-editions without calling a model. General archive recovery, live acquisition
-and broader delegated action remain research questions. Hostile workload
-admission remains closed, and an earlier regression discrepancy is unresolved.
+Through human coordination, two development environments contributed separately checked tools. Both ran local development checks without model inference. Two cases show why the choice of check matters. Diagnostic reports kept arriving while functional service checks failed. In a fictional replay, balances matched while an unresolved item disappeared from review.
 
-[Read the research status and limits →](STATUS.md)
+Wider recovery, review completeness and the limits of delegated action remain open. Hostile workload admission remains closed, and an earlier regression discrepancy is unexplained.
 
 ## Questions worth testing
 
-- When a synthesized memory conflicts with original evidence, what should survive and how should the disagreement be represented?
 - Can past decisions be reconstructed without importing facts learned later?
-- Does curated, provenance-bearing context actually improve subsequent model reasoning, and can retrieval reconstruct relevant conversation branches without losing chronology or duplicating shared history?
-- Can a tool remain useful without a model or central runtime? When does an unresolved operational problem warrant agentic investigation?
-- Can a case history preserve the struggle and the person's own assessment of an outcome without conflating them with independently measured results?
+- When a synthesized memory conflicts with original evidence, what should survive and how should the disagreement be represented?
+- Does carefully selected, source-linked context improve subsequent model reasoning?
 - How can an objective remain available for years without becoming indefinite authority?
 - What would count as independent evidence that an external action occurred, failed, or remains uncertain?
-- Can personal context and intent remain portable when the provider, model, or interface changes?
 
-Personal research, technical work, and evidence-aware financial analysis are possible application domains. This does not imply automatic brokerage or wallet activity.
+[Evidence and limits](STATUS.md) · [Proposed tests](DIRECTION.md#tests-from-ordinary-use) · [Commercial encounter register](COMMERCIAL_RESISTANCE.md#encounter-register)
 
 ## Defensive research and publication boundary
 
@@ -100,9 +75,7 @@ Security properties are hypotheses until tested against specific invariants. Adv
 
 This public repository is a **separately authored description**, not a mirror of the private codebase. Detailed implementation, test evidence, machine configuration, credentials, and personal material remain private. The internal results described here cannot be reproduced from the public repository alone.
 
-**Start here:** [DIRECTION.md](DIRECTION.md) for the long-term ambition; [STATUS.md](STATUS.md) for what has and has not been demonstrated; [Commercial Encounters](COMMERCIAL_RESISTANCE.md) for the case histories.
-
-**Publication workflow:** [AGENTS.md](AGENTS.md) describes proposal branches, privacy review and the small disclosure check.
+[AGENTS.md](AGENTS.md) describes proposal branches, privacy review and the small disclosure check.
 
 **Documentation license:** The original text in this public README, [DIRECTION.md](DIRECTION.md), [STATUS.md](STATUS.md), [COMMERCIAL_RESISTANCE.md](COMMERCIAL_RESISTANCE.md), and [AGENTS.md](AGENTS.md) is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE-DOCS.md). Reuse and adaptation are welcome with appropriate attribution. The grant covers the specified public documentation, not implementation code, private research artifacts, or third-party material.
 
