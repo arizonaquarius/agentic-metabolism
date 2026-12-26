@@ -1,28 +1,26 @@
 # Agentic Metabolism
 
-**Research into durable personal context, independent operational tools, and bounded agency.**
+**How could one person use frontier AI, familiar tools and equipment they already own to serve themselves, their family and their community?**
 
-When a subscription comes up for renewal, can you recover the reasons you decided to keep it last year? The answer may be scattered across conversations and documents. A summary of the decision may leave out the problem you were trying to solve or the alternative you meant to try.
+Consider a family trying to recover a collection of recordings. A model might help a relative work out why some files went missing and write a tool to check future copies. A year later, can someone else in the family find the instructions, restore a recording and play it? Could another household use the same tool with its own files?
 
-Agentic Metabolism (AM) is an experimental personal institution that grew in part from a study of personal conversation histories. Its aim is to preserve the reasoning behind decisions, turn recurring work into tools a person can use without a model, and give that person an independent way to check the results.
-
-Three complementary concerns shape the research.
-
-- **Information continuity.** Where did a claim originate? Was it observed, inferred, disputed, or corrected? Can we reconstruct what was understood *at the time*, before later evidence arrived?
-- **Operational competence.** What can dependable, independently usable tools collect, transform, verify, maintain or recover without needing a reasoning model?
-- **Governed action.** What does the person want? What may a model propose? What was authorized, within which limits, and what independent evidence tells us what actually happened?
-
-A newer AI summary should not quietly replace original evidence. A persistent reminder should not become standing permission to act. A model reporting success is not the same thing as observing an effect.
-
-AM is a **non-commercial personal research and development project**. Small working components coexist with unfinished integration and architectural experiments. It is not a publicly available personal assistant, a production security platform, or an unrestricted autonomous system.
+Agentic Metabolism (AM) is a noncommercial personal research project. It began with a study of conversation histories and a question about memory. Could a person return to an unfinished investigation and recover the reasons behind an earlier choice? That question now extends to the tools, knowledge and time a person can put at the disposal of others.
 
 ## Why build it?
 
-The longer-term ambition is a **personal cognitive interface** where a person can revisit observations, inspect changes of mind, recover unfinished objectives, test competing interpretations and enlist replaceable models and tools. The original evidence remains available for challenge and correction. The person remains responsible for intent and consequential authorization.
+A model can help solve a problem in an afternoon. Whether the result stays useful depends on what the person can keep, understand, run and adapt. A recurring task also costs time, electricity, connectivity and attention. Sometimes the best improvement is a check that runs quietly and gives someone an evening back.
 
-Consider a recurring check on a collection of files. Keep the reason for selecting them and an inventory of what belongs in the collection. Use a tool to compare a copy against that inventory. Then try restoring the material and using it. A matching copy answers only the first question about recovery.
+That evening might go toward learning a trade skill, making music or following a question for the pleasure of finding out. A working example built with fictional material could help another learner while the original records stay private.
 
-“Metabolism” is a metaphor for how experience feeds back into practice. A failed restore might change the procedure, prompt a better check or reopen the original decision. The record should preserve the failure and the person's reasons for changing course.
+Three questions guide the work.
+
+- **Can I pick it up again?** Keep original observations, interpretations and corrections distinct so a later reader can reconstruct what was known at the time.
+- **Can I do it again?** Turn repeated work into tools that still run when the original assistant is unavailable. Check the result independently.
+- **Who decides?** Keep the person’s purpose, the actions they authorized and the effects someone observed separate. An unfinished objective can survive for years while permission to act expires.
+
+The name *Metabolism* refers to the way experience changes practice. A failed restore can become a better check. The record of the failure can help the next person understand why the check exists.
+
+The longer-term aim is a personal cognitive interface for examining evidence, revisiting decisions and trying different tools or models. This repository publishes the research account. A public assistant, production security platform and unrestricted autonomous operation are outside its scope.
 
 ## Architectural separation
 
@@ -61,6 +59,8 @@ Wider recovery, review completeness and the limits of delegated action remain op
 
 ## Questions worth testing
 
+- Could another person use a method with their own material, without access to the original author’s account?
+- Does a new tool leave more time for learning and creative work once its upkeep is counted?
 - Can past decisions be reconstructed without importing facts learned later?
 - When a synthesized memory conflicts with original evidence, what should survive and how should the disagreement be represented?
 - Does carefully selected, source-linked context improve subsequent model reasoning?
